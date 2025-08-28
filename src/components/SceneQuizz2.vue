@@ -393,6 +393,7 @@ ul {
   margin-block-start: 1em;
   margin-block-end: 1em;
   padding-inline-start: 0px !important;
+  margin-left: -50px;
 }
 
 li {
