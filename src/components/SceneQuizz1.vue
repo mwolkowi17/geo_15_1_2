@@ -352,8 +352,8 @@ const pytanieToDisplay = (miejsce) => {
   left: 0px;
   margin-top: 0px;
   margin-bottom: 0px;
-  /* padding: 20px; */
-  /* display: inline-block; */
+  margin-left: -52px;
+  padding-left: 20px;
 }
 
 .pytanie1:focus {
@@ -619,7 +619,7 @@ li {
 .button-dalej-dobrze:focus {
   /* border: 4px solid #08e926; */
   /* outline: thick double #08e926 !important; */
-  outline: 5px solid #08e926 !important;
+  outline: 5px solid #ffffff !important;
 }
 
 /* The animation code */

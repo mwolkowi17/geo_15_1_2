@@ -112,7 +112,7 @@ function koniecPulapki() {
   position: absolute;
   left: 545px;
   top: 590px;
-  border: 4px solid rgb(0, 187, 255);
+  border: 4px solid rgb(0, 0, 0);
 
 }
 
@@ -122,7 +122,7 @@ function koniecPulapki() {
 
 .przycisk_pulapka1:focus {
   /* outline: thick double #08e926; */
-  outline: 5px solid #08e926;
+  outline: 5px solid #ffffff;
 }
 
 /* The animation code */

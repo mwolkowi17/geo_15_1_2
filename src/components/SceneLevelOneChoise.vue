@@ -20,8 +20,8 @@ onMounted(() => {
         <h1 class="sr-only">Wybór poziomu</h1>
         <h2 class="title">Poziom trudności</h2>
         <button class="level-button latwy my-button" ref="button-focus" @click="$emit('wybor-levelu1')"
-                    @keydown.enter="$emit('wybor-levelu1-focus')" role="button">łatwy</button>
-        <button class="level-button trudny" role="button" aria-disabled ="true" disabled>trudny</button>
+                    @keydown.enter="$emit('wybor-levelu1-focus')" role="button">Poziom 1</button>
+        <button class="level-button trudny" role="button" aria-disabled ="true" disabled>Poziom 2</button>
     </div>
  
 

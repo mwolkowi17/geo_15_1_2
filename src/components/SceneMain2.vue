@@ -601,7 +601,7 @@ function clickWithMouse() {
 }
 
 .ruch1:focus {
-    outline: 5px solid #e90808;
+    outline: 5px solid rgb(29, 56, 80);
 }
 
 .ruch-text {
